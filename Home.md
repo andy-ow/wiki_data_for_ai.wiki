@@ -9,10 +9,11 @@ Installation:
 
 Example usage:
 
-`from wiki_data_for_ai import get_wiki
+`
+from wiki_data_for_ai import get_wiki
 df = get_wiki('2020 Summer Olympics',
                   title_filter=lambda title: '2020' in title and 'olympi' in title.lower(),
                   verbose=True)
     df.to_csv('podatki.csv')
-
+`
 
