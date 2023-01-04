@@ -5,7 +5,7 @@ Based on [openai-cookbook example](https://github.com/openai/openai-cookbook/blo
 
 Installation:
 
-`pip install wiki_data_for_ai`
+    pip install wiki_data_for_ai
 
 Example usage:
 
